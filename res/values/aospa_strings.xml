@@ -456,4 +456,9 @@
     <string name="obscura_reboot_dialog_button_later">Restart Later</string>
     <string name="obscura_detach_playstore_title">Detach from Play Store</string>
     <string name="obscura_detach_playstore_summary">Hide app from Google Play Store to prevent automatic updates</string>
+
+    <!-- Double tap to check phone -->
+    <string name="double_tap_title">Double tap</string>
+    <string name="doze_double_tap_title">Double tap to check phone</string>
+    <string name="doze_double_tap_summary">Pulse notifications by a double tap</string>
 </resources>
