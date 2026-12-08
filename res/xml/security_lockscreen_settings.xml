@@ -42,6 +42,12 @@
             settings:searchable="false"
             settings:controller="com.android.settings.biometrics.face.FaceSettingsLockscreenBypassPreferenceController" />
 
+        <SwitchPreferenceCompat
+            android:key="lockscreen_show_carrier"
+            android:title="@string/lockscreen_show_carrier_title"
+            android:summary="@string/lockscreen_show_carrier_summary"
+            settings:controller="com.android.settings.display.LockscreenCarrierPreferenceController" />
+
         <com.android.settingslib.PrimarySwitchPreference
             android:key="widgets_on_lockscreen"
             android:title="@string/widgets_on_lockscreen_title"
