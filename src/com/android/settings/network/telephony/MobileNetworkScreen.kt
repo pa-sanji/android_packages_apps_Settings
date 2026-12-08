@@ -131,6 +131,8 @@ private constructor(
                 +MobileNetworkSpnPreference(context, subId)
                 +MobileNetworkPhoneNumberPreference(data)
                 +EnabledNetworkModePreference(data)
+                +AutoSelectNetworkPreference(context, subId)
+                +ChooseNetworkPreference(context, subId)
                 +MobileNetworkImeiPreference(data)
                 if (AudioFlags.supportPerPhoneAccountRingtone()) {
                     +SimRingtonePreference(context, subId) order 110
