@@ -407,7 +407,7 @@ public class Settings extends SettingsActivity {
             return false;
         }
     }
-    public static class RunningServicesActivity extends SettingsActivity { /* empty */ }
+    public static class RunningServicesActivity extends SubSettings { /* empty */ }
     public static class BatterySaverSettingsActivity extends SettingsActivity { /* empty */ }
     public static class BatterySaverScheduleSettingsActivity extends SettingsActivity { /* empty */ }
     public static class AccountSyncSettingsActivity extends SettingsActivity { /* empty */ }
