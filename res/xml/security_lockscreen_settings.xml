@@ -48,6 +48,12 @@
             android:summary="@string/lockscreen_show_carrier_summary"
             settings:controller="com.android.settings.display.LockscreenCarrierPreferenceController" />
 
+        <SwitchPreferenceCompat
+            android:key="lockscreen_battery_info"
+            android:title="@string/lockscreen_battery_info_title"
+            android:summary="@string/lockscreen_battery_info_summary"
+            settings:controller="com.android.settings.display.LockscreenBatteryInfoPreferenceController" />
+
         <com.android.settingslib.PrimarySwitchPreference
             android:key="widgets_on_lockscreen"
             android:title="@string/widgets_on_lockscreen_title"

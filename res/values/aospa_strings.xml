@@ -244,6 +244,10 @@
     <string name="lockscreen_show_carrier_title">Carrier name</string>
     <string name="lockscreen_show_carrier_summary">Show the carrier or SIM name on the lock screen</string>
 
+    <!-- Lockscreen charging info -->
+    <string name="lockscreen_battery_info_title">Charging info</string>
+    <string name="lockscreen_battery_info_summary">Show charging current, voltage, wattage, and battery temperature on the lock screen</string>
+
     <!-- Custom font -->
     <string name="custom_font_title">Custom font</string>
     <string name="custom_font_summary">Install a font file to use as the system font</string>
