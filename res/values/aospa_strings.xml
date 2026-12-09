@@ -237,6 +237,8 @@
     <string name="secure_lockscreen_category_title">Secure lockscreen</string>
     <string name="lockscreen_enable_power_menu_title">Power menu</string>
     <string name="lockscreen_enable_power_menu_summary">Allow accessing power menu on secure lockscreen</string>
+    <string name="power_off_verify_title">Verify before power off</string>
+    <string name="power_off_verify_summary">Require screen lock authentication before powering off or restarting from the lock screen</string>
 
     <!-- Carrier name on lockscreen -->
     <string name="lockscreen_show_carrier_title">Carrier name</string>

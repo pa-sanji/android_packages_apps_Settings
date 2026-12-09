@@ -111,6 +111,12 @@
             android:title="@string/lockscreen_enable_power_menu_title"
             android:summary="@string/lockscreen_enable_power_menu_summary"
             android:defaultValue="true" />
+
+        <co.aospa.framework.preference.SecureSettingSwitchPreference
+            android:key="power_off_verify"
+            android:title="@string/power_off_verify_title"
+            android:summary="@string/power_off_verify_summary"
+            android:defaultValue="false" />
     </PreferenceCategory>
 
     <PreferenceCategory
