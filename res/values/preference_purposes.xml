@@ -642,7 +642,6 @@
     <string name="recent_app_location_access_purpose" translatable="false">recent_app_location_access</string>
     <string name="adaptive_connectivity_enabled_purpose" translatable="false">adaptive_connectivity_enabled</string>
     <string name="enabled_networks_key_purpose" translatable="false">The preferred mobile network type, such as 5G, LTE, or 3G.</string>
-    <string name="choose_network_purpose" translatable="false">Search for and manually select a mobile network operator.</string>
     <string name="enabled_state_container_purpose" translatable="false">enabled_state_container</string>
     <string name="status_header_purpose" translatable="false">A summary of the current mobile data consumed in the current cycle.</string>
     <string name="network_mode_imei_info_purpose" translatable="false">network_mode_imei_info</string>
