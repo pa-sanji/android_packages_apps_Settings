@@ -301,6 +301,18 @@
             android:title="@string/device_theme"
             android:summary="@string/summary_placeholder"/>
 
+        <SwitchPreferenceCompat
+            android:key="qs_tile_alternate_color"
+            android:title="@string/qs_tile_alternate_color_title"
+            android:summary="@string/qs_tile_alternate_color_summary"
+            settings:controller="com.android.settings.display.QsTileAlternateColorPreferenceController" />
+
+        <SwitchPreferenceCompat
+            android:key="notification_bg_alternate_color"
+            android:title="@string/notification_bg_alternate_color_title"
+            android:summary="@string/notification_bg_alternate_color_summary"
+            settings:controller="com.android.settings.display.NotificationBgAlternateColorPreferenceController" />
+
         <Preference
             android:key="vr_display_pref"
             android:title="@string/display_vr_pref_title"
