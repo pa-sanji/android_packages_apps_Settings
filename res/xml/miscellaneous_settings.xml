@@ -38,4 +38,10 @@
         android:summary="@string/miscellaneous_pairip_activity_block_summary"
         android:defaultValue="false" />
 
+    <co.aospa.framework.preference.SystemSettingSwitchPreference
+        android:key="enable_rotation_button"
+        android:title="@string/floating_rotation_button_title"
+        android:summary="@string/floating_rotation_button_summary"
+        android:defaultValue="true" />
+
 </PreferenceScreen>
