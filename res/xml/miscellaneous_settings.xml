@@ -62,4 +62,10 @@
         android:summary="@string/show_clipboard_overlay_summary"
         android:defaultValue="true" />
 
+    <co.aospa.framework.preference.SystemSettingSwitchPreference
+        android:key="block_wallpaper_dimming"
+        android:title="@string/block_wallpaper_dimming_title"
+        android:summary="@string/block_wallpaper_dimming_summary"
+        android:defaultValue="false" />
+
 </PreferenceScreen>
