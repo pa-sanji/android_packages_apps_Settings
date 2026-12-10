@@ -50,4 +50,10 @@
         android:summary="@string/hybrid_rendering_summary"
         android:fragment="com.android.settings.system.HybridRenderingSettings" />
 
+    <co.aospa.framework.preference.SystemSettingSwitchPreference
+        android:key="screenshot_clipboard_only"
+        android:title="@string/screenshot_clipboard_only_title"
+        android:summary="@string/screenshot_clipboard_only_summary"
+        android:defaultValue="false" />
+
 </PreferenceScreen>

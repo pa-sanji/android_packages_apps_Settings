@@ -505,4 +505,8 @@
     <string name="hybrid_rendering_show_system">Show system apps</string>
     <string name="hybrid_rendering_footer">Changing a selection closes the affected running app. SystemUI restarts automatically. Other apps use the new setting the next time they open. Apps use OpenGL if Vulkan is unavailable. To retry Vulkan after a startup crash, turn Hybrid Rendering off and back on.</string>
     <string name="hybrid_rendering_save_failed">Could not save app selection</string>
+
+    <!-- Screenshots -->
+    <string name="screenshot_clipboard_only_title">Copy to clipboard only</string>
+    <string name="screenshot_clipboard_only_summary">Copy screenshot to clipboard instead of saving in storage</string>
 </resources>
