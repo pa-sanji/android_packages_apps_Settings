@@ -301,6 +301,12 @@
             android:title="@string/device_theme"
             android:summary="@string/summary_placeholder"/>
 
+        <Preference
+            android:key="clock_date_settings"
+            android:title="@string/clock_date_settings_title"
+            android:summary="@string/clock_date_settings_summary"
+            android:fragment="com.android.settings.display.ClockDateSettings" />
+
         <SwitchPreferenceCompat
             android:key="qs_tile_alternate_color"
             android:title="@string/qs_tile_alternate_color_title"
