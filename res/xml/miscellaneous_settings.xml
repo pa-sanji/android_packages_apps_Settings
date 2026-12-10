@@ -44,4 +44,10 @@
         android:summary="@string/floating_rotation_button_summary"
         android:defaultValue="true" />
 
+    <Preference
+        android:key="hybrid_rendering_settings"
+        android:title="@string/hybrid_rendering_title"
+        android:summary="@string/hybrid_rendering_summary"
+        android:fragment="com.android.settings.system.HybridRenderingSettings" />
+
 </PreferenceScreen>

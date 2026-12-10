@@ -213,6 +213,7 @@ import com.android.settings.custom.spoofing.PlayIntegrityFix;
 import com.android.settings.custom.spoofing.SpoofSettings;
 import com.android.settings.custom.spoofing.TrickyStore;
 import com.android.settings.custom.spoofing.TrickyStoreAppSettings;
+import com.android.settings.system.HybridRenderingSettings;
 import com.android.settings.system.MiscellaneousSettings;
 import com.android.settings.system.ResetDashboardFragment;
 import com.android.settings.system.ShadePanelsFragment;
@@ -378,6 +379,7 @@ public class SettingsGateway {
             MainClear.class.getName(),
             MainClearConfirm.class.getName(),
             MiscellaneousSettings.class.getName(),
+            HybridRenderingSettings.class.getName(),
             SpoofSettings.class.getName(),
             PlayIntegrityFix.class.getName(),
             TrickyStore.class.getName(),
